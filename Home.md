@@ -22,10 +22,20 @@ Early gameplay isn't much affected by this mod.  All of the command modules now 
 
 There you go!  It comes with 3 units of "Snacks Tier-4".  3 snacks is enough to supply one kerbal for three days, or three kerbals for one day.
 
-So...  Why is it "Snacks-Tier4" and not just "Snacks"?  Well, that's because Tier4 snacks are the good stuff - they're produced on Kerbin and they can satisfy a Kerbal's requirements.  As we'll see later, there are other tiers that aren't quite so good...  But more on that later.  For now know that just about all the time you'll be loading up your ships with "Tier-4" stuff.
+So...  Why is it "Snacks-Tier4" and not just "Snacks"?  Well, that's because Tier4 snacks are the good stuff - they're produced on Kerbin and they can satisfy all a Kerbal's needs.  As we'll see later, there are other tiers that aren't quite so good...  But more on that later.  For now know you'll be loading up your ships with "Tier-4" stuff on Kerbal.
 
-  1 week grace period
-  Consider a stayputnik
+But you'll notice that it's _just_ the command pods that get the food added to them.  Crew modules don't get the benefit of that.  But it's not the Kerbal way to let things like that get us down.  Let's go anyway with a 3-kerbal crew.  Now, a [a sub-day Mun mission is a thing](https://www.youtube.com/watch?v=G9w5Q9etltE) but if you're on a shoestring delta-v budget, it's about a day out and a day back...  But we're gonna push on anyway and see what happens!  It all starts out alright but as we approach the Mun, we can see our stocks of Snacks-Tier4 dropping at an alarming rate.  While we can keep looking at the status in the tweakables dialog, we can see it better in the PKS status monitor.  You access it via the cupcake in your toolbar:
+
+TODO: Picture of cupcake and dwindling status
+
+But we're on our way to the Mun and there's no turning around, so we press on, and the food runs to zero right as we land...  But still that's not a problem, because although the Kerbal space program management might not be totally on top of looking out for the Kerbals' interests, the Kerbals are.
+
+TODO: Picture of landed craft
+
+It seems they've snuck on board 7 days of emergency rations; they'll do fun stuff, if you ask them to.  They're happy to do science and run the spaceship and go EVA, but you'll find later that they don't like to do farming or any other stuff while they're living on emergency rations.  Once they run out of emergency rations, they'll be unable to do anything to help themselves _including_flying_themselves_home_or_evaing_to_a_rescue_ship_!  A Stayputnik is a good idea to keep yourself out of danger.  But hey, alls well that ends well.  We get our crew home before that comes to pass.
+
+TODO: Picture of landed craft
+
 
 # To Minmnus!
   Mission planning 101 - having enough food
