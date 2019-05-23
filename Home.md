@@ -2,7 +2,17 @@ Welcome to the ProgressiveColonizationSystem wiki!
 
 Pardon the dust...
 
-Introduction
+# Introduction
+
+This mod is for you if you want to do more than just plant flags and gather science when you get to other planets.  It's a life support mod, but not one that's built around realism - it's built around gameplay.  The mod encourages you to make a variety of vessels -- you'll need bases, orbital outposts rovers and unmanned probes to be successful.  You'll need to make several trips in order to finally reach a self-sustaining colony, starting with a few brave explorers and followed up by large teams of specialist kerbals ready to go to space and stay there.
+
+This mod also features a production chain, but it departs from the many production-based mods that depend on finding just the right spot to land and working out complex interplays between production and efficiency.  It uses simple math that doesn't vary depending on where you land so you can easily plan your missions without resort to spreadsheets.
+
+Although the tech-tree is still there, the tech tree just governs what parts are available.  If you want to advance your colonies towards self-sufficiency, there's only one thing to do: go live there.  It's through actual practical experience that your Kerbals will learn how to survive out there.
+
+So hey, let's dive in and walk through the whole process of setting up colonies!
+
+TODO:  Don't push the stuff that doesn't work - heat, solar
 
 # To the Mun!
   Food is consumed at 1 per day
@@ -14,7 +24,7 @@ Introduction
   Configurable Storage
 
 # Herding Kerbals
-  Unmanned intraplanetary missions
+  Unmanned interplanetary missions
   Key techs to unlock
   To build landed bases, you need to send a mission there & back
   Plan for a big crew
