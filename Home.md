@@ -15,7 +15,15 @@ So hey, let's dive in and walk through the whole process of setting up colonies!
 TODO:  Don't push the stuff that doesn't work - heat, solar
 
 # To the Mun!
-  Food is consumed at 1 per day
+
+Early gameplay isn't much affected by this mod.  All of the command modules now contain a little bit of snacks in them -- enough for a few days in space.  So your first tool for planning your missions is just looking at the resource loadout on your command pod:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/mk1cmdpod.PNG|alt=Supplies on the mk1 pod]]
+
+There you go!  It comes with 3 units of "Snacks Tier-4".  3 snacks is enough to supply one kerbal for three days, or three kerbals for one day.
+
+So...  Why is it "Snacks-Tier4" and not just "Snacks"?  Well, that's because Tier4 snacks are the good stuff - they're produced on Kerbin and they can satisfy a Kerbal's requirements.  As we'll see later, there are other tiers that aren't quite so good...  But more on that later.  For now know that just about all the time you'll be loading up your ships with "Tier-4" stuff.
+
   1 week grace period
   Consider a stayputnik
 
