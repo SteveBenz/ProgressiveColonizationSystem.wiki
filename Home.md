@@ -36,8 +36,20 @@ It seems they've snuck on board 7 days of emergency rations; they'll do fun stuf
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/munreturn.png|alt=Another textbook splashdown]]
 
-
 # To Minmnus!
+
+So yeah, that Mun mission was a little sketchy!  Turns out space _is_ hard!  But it's nothing that a little technology can't solve.  How hard could it be to research a space-rated lunchbox anyway?  Well, the tech you need to get started is
+"Fuel Systems" and the part  we want to get out of that tech is the KRDA-O200 Cargo Container.  That's a general-purpose container, and we can use it as snack storage to make sure that our 2-week voyage to Minmus is comfortably outfitted.
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/storagetech.png|alt=Fuel Systems - the first food storage tech]]
+
+> Mod Author's Note!  This comes from Station Parts Expansion Redux, which defines a bunch of general-purpose parts for space stations and bases that's been adapted to work with this mod.  One day perhaps we'll create a few more smaller storage containers that look the part a little bit better for the early missions.
+
+
+
+
+
+
   Mission planning 101 - having enough food
   Configurable Storage
 
