@@ -32,9 +32,9 @@ But we're on our way to the Mun and there's no turning around, so we press on, a
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/OnMunNoFude.png|alt=Secret 7-day snacks supply]]
 
-It seems they've snuck on board 7 days of emergency rations; they'll do fun stuff, if you ask them to.  They're happy to do science and run the spaceship and go EVA, but you'll find later that they don't like to do farming or any other stuff while they're living on emergency rations.  Once they run out of emergency rations, they'll be unable to do anything to help themselves _including_flying_themselves_home_or_evaing_to_a_rescue_ship_!  A Stayputnik is a good idea to keep yourself out of danger.  But hey, alls well that ends well.  We get our crew home before that comes to pass.
+It seems they've snuck on board 7 days of emergency rations; they'll do fun stuff, if you ask them to.  They're happy to do science and run the spaceship and go EVA, but you'll find later that they don't like to do farming or any other stuff while they're living on emergency rations.  Once they run out of emergency rations, they'll be unable to do anything to help themselves _including flying themselves home or EVAing to a rescue ship_!  A Stayputnik is a good idea to keep yourself out of danger.  But hey, all's well that ends well.  We get our crew home before that comes to pass.
 
-TODO: Picture of landed craft
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/munreturn.png|alt=Another textbook splashdown]]
 
 
 # To Minmnus!
