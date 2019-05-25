@@ -36,7 +36,7 @@ It seems they've snuck on board 7 days of emergency rations; they'll do fun stuf
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/munreturn.png|alt=Another textbook splashdown]]
 
-# To Minmnus!
+# To Minmus!
 
 So yeah, that Mun mission was a little sketchy!  Turns out space _is_ hard!  But it's nothing that a little technology can't solve.  How hard could it be to research a space-rated lunchbox anyway?  Well, the tech you need to get started is
 "Fuel Systems" and the part  we want to get out of that tech is the KRDA-O200 Cargo Container.  That's a general-purpose container, and we can use it as snack storage to make sure that our 2-week voyage to Minmus is comfortably outfitted.
