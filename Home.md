@@ -66,14 +66,30 @@ The next step in our journey is agroponics.  'Scanning Tech' is one of the techn
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/scanningtech.png|alt=Scanning Tech - for hydroponics, farming and scanning]]
 
-Note that Scanning Tech has a couple of other treasures we'll need later - the K&K Planetary Greenhouse and the 
+Note that Scanning Tech has a couple of other treasures we'll need later - the K&K Planetary Greenhouse and the orbital scanning lab.  So let's crack open one of these guys in the VAB.
 
-  Highlight the "Production" and effectiveness things
-  Mission Planning 102 - Tiered Food
-  Tiered Food
-  Tiered Fertilizer
-  Breakthroughs - note you can't advance research anymore
-  Limits on Hydroponic Research
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/agroponics.png|alt=Agroponics production]]
+
+First, take a look at where we found this part - it's buried in the "PKS" tab - anything to do with progressive production will be found here.  You can also find the parts scattered around in life support and utilities, but this is your go-to tab for all things to do with production on your colonies and stations.
+
+Second, there's the crew tab.  All of the PKS tabs have a notion of required staffing.  They don't require you place the kerbal in the part to work, they just require the right kind of crew to be present anywhere on the station.  In this case, it requires a staffing level of .5 -- so one kerbal can operate two of these things.  Since we're starting at the bottom, this part will have to be Tier 0, so it requires a 1-star scientist or any biologist to run.  So you can see that in the early game, generalists are useful to have around, but as you go up in tiers, either you have to be quite adept at shuttling your Kerbals around the planets or you have to get a whole lot of specialists.  But in any case, you can see that a 2-star scientist is plenty enough to get you through the early days.
+
+Third, there's the production.  First, the "capacity" is how much stuff the unit can produce, "input" is what it requires to do that production and, in the case of food-related things, there's a notion of "quality".  For snacks, what it's telling you is that the food it's producing at Tier-0 can only satisfy 20% of a Kerbal's diet.  The practical upshot for us is that if we hurl one of these things into orbit, it'll produce 2 units per day.  However, each Kerbal will eat no more than .2 of the food produced by this thing (the rest will have to be Snacks-Tier4 supplied from the planet).  So, at Tier0, you can jam 10 Kerbals on this station, and they'll eat 0.8*10 or 8 Snacks-Tier4 a day, and they'll go through .2*10 or 2 fertilizer.
+
+A tiered producer like the hydroponics lab here will use one input for each unit of output.  (Because one of the goals here is to make the math as simple as possible).  Also, the input has to be at least the same tier as the producer.  So here, actually, we don't need to bring Tier-4 fertilizer - we could bring Tier-0 if we felt like it.  But it's usually just simpler to pack the highest tier.  Also note that fertilizer is substantially less bulky and less massive than snacks themselves, so a stupendous number of them fit into the storage containers.  Be sure to look at the "Calculator" tab of the cupcake dialog to see that you bring a sane amount.
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/kerblab1.png|alt=Your first orbital station]]
+
+After you get this thing in orbit, you can see that the production dialog has some tools to help us keep track of when we'll need to send up additional supplies.  The "Progression" tab is crucial for you here.  It'll tell you how long it'll take to reach the next tier.  After you do that, you'll have to push a new hydroponic module into orbit that's configured for the new technology.  If you don't have the "Kerbal Alarm Clock" mod, you absolutely should get it.  It can be a huge help in managing these things.
+
+If you've played KSP for any length of time, you'll have been frustrated by power and heat management at time warp.  To minimize your frustration level, it's a good idea to wait until the ship you're about to hop into is in direct sunlight to ensure it doesn't decide that your ship had no power for the entire 427 days you were time-warping.
+
+Two final notes on progression:
+
+1. Only cutting-edge parts will contribute towards future research.  So, for example, if you have a station like the one shown here and you reach Tier-1, and then dock a Tier-1 hydroponics module to it, be sure and shut down the old part.  This frees up crew resources and it ensures that your Kerbals are eating the maximum amount of the Tier-1 food.
+2. Hydroponics research is limited near kerbin.  You can only research towards tier-3 when you're in a ship that's outside of Kerban's SOI, and you can only research towards Tier-4 when you're well outside it (on your way beyond Eve & Duna).
+
+Finally, if you like building big orbital bases, "Konstruction" is a great mod to get.  It allows you to basically dock your pieces together, and then delete the docking port pair.  This means you get the fun of hand-building your base and not have so many kraken problems.
 
 # Munbase One
   Gotta have an orbital lab
