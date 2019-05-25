@@ -62,12 +62,18 @@ So that about wraps up the early-career stuff.  Stored snacks is really the only
 
 # Kerblab
 
+The next step in our journey is agroponics.  'Scanning Tech' is one of the technologies you'll need:
 
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/scanningtech.png|alt=Scanning Tech - for hydroponics, farming and scanning]]
+
+Note that Scanning Tech has a couple of other treasures we'll need later - the K&K Planetary Greenhouse and the 
+
+  Highlight the "Production" and effectiveness things
   Mission Planning 102 - Tiered Food
   Tiered Food
   Tiered Fertilizer
-  Limits on Hydroponic Research
   Breakthroughs - note you can't advance research anymore
+  Limits on Hydroponic Research
 
 # Munbase One
   Gotta have an orbital lab
