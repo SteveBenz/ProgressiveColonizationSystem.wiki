@@ -47,7 +47,7 @@ So yeah, that Mun mission was a little sketchy!  Turns out space _is_ hard!  But
 
 For our mission to minmus, we're going to equip one of those storage modules.  So build up a Minmus rocket, and just add this container on.  I've built up a 3-kerbal mission with a 1-kerbal lander.  The lander can hop all about the surface picking up loads of science while the other two kerbals just sit back and watch the scientist do all the work.
 
-[[https://github.com/SteveBenz/pksmedia/blob/master/images/basicstoraeg.png|alt=The basics of setting up a medium-duration mission]]
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/basicstorage.png|alt=The basics of setting up a medium-duration mission]]
 
 The container is in the "Payload" parts bin, and you kit it out by pushing the "Select Cargo" button on the tweakable dialog.  You want to select those tasty, tasty "Snacks-Tier4".  Now, you could just look divide the number of snacks you pack by the number of kerbals on board to get the number of days you can stay out, but if you don't want to do the math, but we've got computers for that nowadays.  To get the work done for you, you can hit the "Cupcake" button on your toolbar to bring up the PKS dialog.  From there, you can go to the "Calculator" tab to enter in the number of days you want to be out and it'll let you know whether you're good to go or not.
 
