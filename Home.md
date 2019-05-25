@@ -74,7 +74,7 @@ First, take a look at where we found this part - it's buried in the "PKS" tab - 
 
 Second, there's the crew tab.  All of the PKS tabs have a notion of required staffing.  They don't require you place the kerbal in the part to work, they just require the right kind of crew to be present anywhere on the station.  In this case, it requires a staffing level of .5 -- so one kerbal can operate two of these things.  Since we're starting at the bottom, this part will have to be Tier 0, so it requires a 1-star scientist or any biologist to run.  So you can see that in the early game, generalists are useful to have around, but as you go up in tiers, either you have to be quite adept at shuttling your Kerbals around the planets or you have to get a whole lot of specialists.  But in any case, you can see that a 2-star scientist is plenty enough to get you through the early days.
 
-Third, there's the production.  First, the "capacity" is how much stuff the unit can produce, "input" is what it requires to do that production and, in the case of food-related things, there's a notion of "quality".  For snacks, what it's telling you is that the food it's producing at Tier-0 can only satisfy 20% of a Kerbal's diet.  The practical upshot for us is that if we hurl one of these things into orbit, it'll produce 2 units per day.  However, each Kerbal will eat no more than .2 of the food produced by this thing (the rest will have to be Snacks-Tier4 supplied from the planet).  So, at Tier0, you can jam 10 Kerbals on this station, and they'll eat 0.8*10 or 8 Snacks-Tier4 a day, and they'll go through .2*10 or 2 fertilizer.
+Third, there's the production.  First, the "capacity" is how much stuff the unit can produce, "input" is what it requires to do that production and, in the case of food-related things, there's a notion of "quality".  For snacks, what it's telling you is that the food it's producing at Tier-0 can only satisfy 20% of a Kerbal's diet.  The practical upshot for us is that if we hurl one of these things into orbit, it'll produce 2 units per day.  However, each Kerbal will eat no more than .2 of the food produced by this thing (the rest will have to be Snacks-Tier4 supplied from the planet).  So, at Tier0, you can jam 10 Kerbals on this station, and they'll eat 0.8x10 or 8 Snacks-Tier4 a day, and they'll go through .2x10 or 2 fertilizer.
 
 A tiered producer like the hydroponics lab here will use one input for each unit of output.  (Because one of the goals here is to make the math as simple as possible).  Also, the input has to be at least the same tier as the producer.  So here, actually, we don't need to bring Tier-4 fertilizer - we could bring Tier-0 if we felt like it.  But it's usually just simpler to pack the highest tier.  Also note that fertilizer is substantially less bulky and less massive than snacks themselves, so a stupendous number of them fit into the storage containers.  Be sure to look at the "Calculator" tab of the cupcake dialog to see that you bring a sane amount.
 
@@ -92,7 +92,37 @@ Two final notes on progression:
 Finally, if you like building big orbital bases, "Konstruction" is a great mod to get.  It allows you to basically dock your pieces together, and then delete the docking port pair.  This means you get the fun of hand-building your base and not have so many kraken problems.
 
 # Munbase One
-  Gotta have an orbital lab
+
+When you look hard at the numbers on Tier0 hydroponics parts, you're wise to conclude that these parts, at Tier0, are not serious helps.  They really aren't.  Even in the mid-tiers the hydroponic lab is barely worth its mass.  But hey, space is hard, and these parts are steps along the way to really practical production, but they aren't practical in and of themselves.  Off-world farming is a bit like that too, but it becomes a very real, useful, and practical thing in the mid-tiers.
+
+##  Orbital requirements
+
+In addition to the landed base, you need an orbiting base doing "Scanning" research.  The scanner part at Tier-0 and Tier-1 doesn't really have a function.  You just need to do it.
+
+You can pull this off in a couple ways - one is to have a trivial craft that just includes room for a pilot, a scanning module, and snack storage.  That'll work.
+
+Another way to go is to have a base that does double-duty as a hydroponic research lab.  If you do that route, one thing you can consider is not having the scanning part be integral to the ship -- just dock it on.  That's a decent plan, as it allows you to carry on the hydroponic research in a not-completely-useless way.  If you're using Kerbal Attachment System (and you should, this is one of those mods that makes the game vastly more fun), you can also just directly bolt the part on.  If you're using Extraplanetary Launchpads (and you should, for the same reason), you can build the thing in-place as you need it.
+
+You should also set up one or more relay and scanning satellites.  In addition to  helping with stock game problems (e.g. avoiding those grumpy moments when you want to upload science from your lab and finding that you're not facing Kerbin), when you get to Tier-2, having those up there will make your life easier.  We'll talk about why later, but yeah, even at Tier-0, you should get them up there, if for no other reasons than to act like you know what you're doing.
+
+## Building your station
+
+The really key parts to a landed facility are a Scrounger (okay, okay, it's a drill), a fertilizer factory and a farm.  With just those, you can make some food.  It's also worthwhile to make some "Shinies", which are just things you can sell back on Kerban for cash and reputation.  One thing that doesn't work is hydroponics - that's for orbit and doesn't work when landed.
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/consumptionchart.png|alt=The supply chain]]
+ 
+So yeah, here's a chart that shows what the production chain looks like.  At Tier-0 and Tier-1, you need a stuff-scrounger to power everything.  Don't worry about that Crush-Ins stuff yet - we'll talk about that more later.  For now, you get one of those drills and it produces "Stuff"...  Quite a lot of stuff, actually, and that's good given the number of lines you see popping out of the drill in the diagram.  The first consumer is Fertilizer factories, which make fertilizer, which goes into the farms.  Stuff also flows into the Shinies factories and the rocket part factories, if you have EPL.  The Rocket Parts are a little funny in that they also take a percentage of something called "Complex Parts", which are trucked in from Kerbin.
+
+As with hydroponic output, the snacks from your low-tier snack producers won't be enough, by themselves to feed your kerbals.  The production chains generally just do what makes the most sense.  Kerbals will eat as much locally-produced food as they can.  Excess snacks (produced on farms) will be stored until the storage runs out, then the it'll just be excess capacity.  Fertilizer is the same story - it supplies the farms first, then pumps excess into storage if you have it.
+
+You may have noticed this already, but the Cupcake dialog will show the *net* production.  That is, if you're producing 8 units of Snacks, but your kerbals are eating 6 of those, it will show up as producing 2 units of snacks.
+
+For your first base on a body, you really need to think of it as disposable.  While it's one thing to shut down a single hydroponic lab or scanning part, it's another to try to shut down a whole supply chain and keep straight which Kerbal is manning what part.  It's also hard to build on to a station.  So, for your first landed bases, just think of them as science station whose only purpose is to get you to the next tier.  They can make a few Shinies to pay for themselves, and they can serve other purposes like ISRU fuel manufacture.  But once the next tiers are researched, it's time to abandon them.  Maybe they can be an emergency shelter if you run into trouble at your future bases, but that's about it.
+
+## Getting it there
+
+## Keeping it Supplied
+
   Agroponics doesn't work
   Digger, Fertilizer Factory, Farm
   Mission Planning 201 - Crew and Production
