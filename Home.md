@@ -95,6 +95,8 @@ Finally, if you like building big orbital bases, "Konstruction" is a great mod t
 
 When you look hard at the numbers on Tier0 hydroponics parts, you're wise to conclude that these parts, at Tier0, are not serious helps.  They really aren't.  Even in the mid-tiers the hydroponic lab is barely worth its mass.  But hey, space is hard, and these parts are steps along the way to really practical production, but they aren't practical in and of themselves.  Off-world farming is a bit like that too, but it becomes a very real, useful, and practical thing in the mid-tiers.
 
+The next thing to know is that all the good parts are in the "Advanced Science Tech" research category, which is pretty deep in the research tree (at the 550 level) and requires the fully upgraded R&D Center.  Before you get here, you need to be pretty well-versed in the game - not only because of this requirement but also because you'll need to be able to do reasonably-precise landings and be able to haul some pretty ungainly ships into orbit.
+
 ##  Orbital requirements
 
 In addition to the landed base, you need an orbiting base doing "Scanning" research.  The scanner part at Tier-0 and Tier-1 doesn't really have a function.  You just need to do it.
@@ -105,7 +107,7 @@ Another way to go is to have a base that does double-duty as a hydroponic resear
 
 You should also set up one or more relay and scanning satellites.  In addition to  helping with stock game problems (e.g. avoiding those grumpy moments when you want to upload science from your lab and finding that you're not facing Kerbin), when you get to Tier-2, having those up there will make your life easier.  We'll talk about why later, but yeah, even at Tier-0, you should get them up there, if for no other reasons than to act like you know what you're doing.
 
-## Building your station
+## Planning for your base
 
 The really key parts to a landed facility are a Scrounger (okay, okay, it's a drill), a fertilizer factory and a farm.  With just those, you can make some food.  It's also worthwhile to make some "Shinies", which are just things you can sell back on Kerban for cash and reputation.  One thing that doesn't work is hydroponics - that's for orbit and doesn't work when landed.
 
@@ -113,11 +115,39 @@ The really key parts to a landed facility are a Scrounger (okay, okay, it's a dr
  
 So yeah, here's a chart that shows what the production chain looks like.  At Tier-0 and Tier-1, you need a stuff-scrounger to power everything.  Don't worry about that Crush-Ins stuff yet - we'll talk about that more later.  For now, you get one of those drills and it produces "Stuff"...  Quite a lot of stuff, actually, and that's good given the number of lines you see popping out of the drill in the diagram.  The first consumer is Fertilizer factories, which make fertilizer, which goes into the farms.  Stuff also flows into the Shinies factories and the rocket part factories, if you have EPL.  The Rocket Parts are a little funny in that they also take a percentage of something called "Complex Parts", which are trucked in from Kerbin.
 
-As with hydroponic output, the snacks from your low-tier snack producers won't be enough, by themselves to feed your kerbals.  The production chains generally just do what makes the most sense.  Kerbals will eat as much locally-produced food as they can.  Excess snacks (produced on farms) will be stored until the storage runs out, then the it'll just be excess capacity.  Fertilizer is the same story - it supplies the farms first, then pumps excess into storage if you have it.
+As with hydroponic output, the snacks from your low-tier snack producers won't be enough, by themselves to feed your kerbals.  The production chains generally just do what makes the most sense.  Kerbals will eat as much locally-produced food as they can.  Excess snacks (produced on farms) will be stored until the storage runs out, then the it'll just be excess capacity.  Fertilizer is the same story - it supplies the farms first, then pumps excess into storage if you have it.  And speaking of Hydroponics, you'll note they don't factor into this diagram.  Hydroponics only works in orbital facilities, not landed ones.
 
 You may have noticed this already, but the Cupcake dialog will show the *net* production.  That is, if you're producing 8 units of Snacks, but your kerbals are eating 6 of those, it will show up as producing 2 units of snacks.
 
 For your first base on a body, you really need to think of it as disposable.  While it's one thing to shut down a single hydroponic lab or scanning part, it's another to try to shut down a whole supply chain and keep straight which Kerbal is manning what part.  It's also hard to build on to a station.  So, for your first landed bases, just think of them as science station whose only purpose is to get you to the next tier.  They can make a few Shinies to pay for themselves, and they can serve other purposes like ISRU fuel manufacture.  But once the next tiers are researched, it's time to abandon them.  Maybe they can be an emergency shelter if you run into trouble at your future bases, but that's about it.
+
+## Building the station
+
+So with all that in mind, let's get building a really simple base.  We're going to skip
+rocket parts production on this ship.  Firstly because, for the sake of this tutorial
+we want to keep things simple, second, some folks find EPL cheaty, and third, even if
+you're going for EPL, it's perfectly reasonable to hold off on researching that line until you've made a bunch of progress in the other stuff - it's easy enough to build iterations of the rocket-part producing parts using the parts you built researching the next tier.
+
+Here's a basic base with just one drill, one shinies, and one farm.  When we ask the cupcake about our progress, well, it has a few reservations...
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/tier0munbasewarnings.png|alt=First cut at a base]]
+
+So yeah, we seem to have forgotten the storage.  That's easy enough -- we're going to blow off storing snacks and fertilizer.  The only reason you'd want to store those things is if either:
+
+1.  You want to use it elsewhere (e.g. on your orbital base)
+2.  You want a buffer in the event you run out of power or need to temporarily house some extra Kerbals or something.
+
+But like I said, our Tier-0 base isn't something we're going to be committed to for very long, so we'll scrimp on that.
+
+> You'll also notice that there's a seemingly huge amount of ore storage.  That's owing to the goofiness of the stock ISRU conversion mechanism when you're not at the base.  If you have a base with an ISRU and a drill and no storage, you'll find that if you turn it on and watch it go, it'll produce fuel.  But...  If you go to the tracking station, let a few days go by, and come back to your ISRU, no fuel will have been produced!  The reason why has to do with the way it calculates these things.  Basically, it runs all your parts for a day, individually.  So, for example, it'll run your drill for a day - find that it produces a whole lot, but there's no place to store it, so your base has zero ore.  Then it runs the ISRU, finds it has no input and produces nothing.  So, to get ideal production out of an ISRU, what you have to do is have an ore tank big enough to store an entire kerbal-day worth of ore.  Ouch.  So yeah, having a big ore tank is a good idea.  The ore tank size basically governs how much fuel the ISRU produces when you're not passing time at the base.
+
+But the storage is one thing -- what it's *really* bent about is this: "Need to set up the target for the world-specific parts".  What that means is that it wants us to do is set the parts up for a particular body, you do that by clicking "Change Setup" in the part tweakables:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/partsetup.png|alt=Part Setup]]
+
+So yeah, set it up for Mun/Tier-0 and press "Setup All Parts".  That'll put all of them in this configuration.  Going forward, if you add new parts, it'll try to configure them automatically based on the body you choose here.
+
+We should also address the storage issues for Shinies and Tier-4 Snacks and the crew problem before we go on to the "Calculator" view of the cupcake dialog.
 
 ## Getting it there
 
