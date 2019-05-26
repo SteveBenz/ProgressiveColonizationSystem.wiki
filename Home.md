@@ -169,11 +169,11 @@ If we look at our drill, it's actually got a capacity of 25 stuff - we're only u
 
 So yeah, there are a lot of means of getting stuff like this to orbit - you can build it in orbit with Konstruction or Extraplanetary Launchpads.  But when you're talking this kind of scale, you can do it the Kerbal way by offsetting a lack of aerodynamic efficiency with more boosters.  Whatever you want to do to get it there is up to you.  You can download the craft file here:
 
-https://github.com/SteveBenz/pksmedia/blob/master/images/Mun%20Tier%200%20Base.craft
+https://github.com/SteveBenz/pksmedia/blob/master/craft/Mun%20Tier%200%20Base.craft
 
 The production tab just shows us that the base is producing as it was predicted to at the SPH, the most interesting part is the "Progression" tab, which shows us how long we have to wait for a breakthrough:
 
-[[https://github.com/SteveBenz/pksmedia/blob/master/craft/tier0munbaselanded.png|alt=Tier 0 Base on the Mun]]
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/tier0munbaselanded.png|alt=Tier 0 Base on the Mun]]
 
 We're going to be advancing to the next tier of production (which is the mining and fertilizer production) in very short order, but farming is going to lag way behind.  That might seem surprising, but remember we have only .3 of a Kerbal actually working on maintaining the farm.
 
