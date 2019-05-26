@@ -165,12 +165,23 @@ On this little base, we can see that we're actually using up almost all of the f
 
 If we look at our drill, it's actually got a capacity of 25 stuff - we're only using 12 of that right now - 6 on the fertilizer factory and 6 on the shinies factory.  We also have engineers/technicians with time on their hands as we saw in the crew dialog.  So, we could actually toss up a second shinies factory into the mix.  We're still good on our production chain because we're producing 25 stuff, and consuming 18 of it.  We're producing 6 fertilizer and using 2 of it, and 12 shinies to truck back to Kerban for some of those sweet sweet funds.
 
-
-
-
 ## Getting it there
 
+So yeah, there are a lot of means of getting stuff like this to orbit - you can build it in orbit with Konstruction or Extraplanetary Launchpads.  But when you're talking this kind of scale, you can do it the Kerbal way by offsetting a lack of aerodynamic efficiency with more boosters.  Whatever you want to do to get it there is up to you.  You can download the craft file here:
+
+https://github.com/SteveBenz/pksmedia/blob/master/images/Mun%20Tier%200%20Base.craft
+
+The production tab just shows us that the base is producing as it was predicted to at the SPH, the most interesting part is the "Progression" tab, which shows us how long we have to wait for a breakthrough:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/tier0munbaselanded.png|alt=Tier 0 Base on the Mun]]
+
+We're going to be advancing to the next tier of production (which is the mining and fertilizer production) in very short order, but farming is going to lag way behind.  That might seem surprising, but remember we have only .3 of a Kerbal actually working on maintaining the farm.
+
+If you're in a hurry, you're going to want to add on a couple extra farms and make sure to have storage for the Tier-0 Snacks (to make sure you actually produce all the snacks).  Once you get ready to make a Duna mission, where you really want to be certain of completing all your Tier-0 objectives before the next transfer window, that'll be pretty important.
+
 ## Keeping it Supplied
+
+But for now, our tenuous foothold on the Mun is going to require a few supply drops to keep it going.  We're going to need to bring it supplies and take away the shinies every 300 days or so.
 
   Intervessel Transfer
   (Be sure to talk about Solar & heat)
