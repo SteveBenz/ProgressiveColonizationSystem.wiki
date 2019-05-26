@@ -149,15 +149,29 @@ So yeah, set it up for Mun/Tier-0 and press "Setup All Parts".  That'll put all 
 
 We should also address the storage issues for Shinies and Tier-4 Snacks and the crew problem before we go on to the "Calculator" view of the cupcake dialog.
 
+First we should look at the crew tab which is telling us that we have to staff .6 engineers or technicians for the shinies & fertilizer and .6 engineers or miners for the drill.  In this case, we could take any combination of those two types of kerbals.  Plus we also need a farmer or a scientist for the farming part.  For this base, we will also need scientists for the research lab and an engineer for the ISRU, so you could, at a minimum, go for 1 scientist, 1 engineer, and one miner.
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/simlecrew.png|alt=Crew allocation]]
+
+The crew tab is breaking down for us what types of crew are needed for what parts.  In this base, it's pretty easy to figure it out.  You could just look at the requirements in the part details and get this far.  But as you get up into more complicated bases, having the full list of crew requirements in one spot is helpful.
+
+After that, you can go for as many hangers-on as you like, but that's the minimum to run the gear.  One other thing you should take into consideration is that, although we said that we didn't strictly _need_ to have fertilizer and Tier-0 Snacks storage, if we do actually have them, then we end up getting to Tier-1 faster, because progression is based on how much stuff you produce.  If you only have a couple of Kerbals on board eating the snacks, then you won't progress as fast as if you were feeding the kerbals and making a stash of supplies.
+
+So let's look at production with just the three kerbals and see where we are if we add the storage for fertilizer and snacks:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/simleproduction.png|alt=Production]]
+
+On this little base, we can see that we're actually using up almost all of the food that we produce in the farm with our three kerbals.  We're producing a steady stream of 6 shinies per day, and we'll have a full load after a year or so.  So why are we producing so much fertilizer?  Well, if you look at the fertilizer factory in the parts detail, you see that has a "capacity" of 6 (meaning it makes 6 fertilizer per day) and a farm has a capacity of 2 (meaning it makes 2 food per day out of 2 fertilizer per day).  So a fertilizer factory can actually support 3 farms, but we're only giving it one.  Hence it produces an excess of 4 fertilizer per day.  Okay, but since we've shown we don't really need more farms than we have, it's not that interesting.
+
+If we look at our drill, it's actually got a capacity of 25 stuff - we're only using 12 of that right now - 6 on the fertilizer factory and 6 on the shinies factory.  We also have engineers/technicians with time on their hands as we saw in the crew dialog.  So, we could actually toss up a second shinies factory into the mix.  We're still good on our production chain because we're producing 25 stuff, and consuming 18 of it.  We're producing 6 fertilizer and using 2 of it, and 12 shinies to truck back to Kerban for some of those sweet sweet funds.
+
+
+
+
 ## Getting it there
 
 ## Keeping it Supplied
 
-  Agroponics doesn't work
-  Digger, Fertilizer Factory, Farm
-  Mission Planning 201 - Crew and Production
-  Shinies
-  ISRU
   Intervessel Transfer
   (Be sure to talk about Solar & heat)
   
