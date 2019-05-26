@@ -151,7 +151,7 @@ We should also address the storage issues for Shinies and Tier-4 Snacks and the 
 
 First we should look at the crew tab which is telling us that we have to staff .6 engineers or technicians for the shinies & fertilizer and .6 engineers or miners for the drill.  In this case, we could take any combination of those two types of kerbals.  Plus we also need a farmer or a scientist for the farming part.  For this base, we will also need scientists for the research lab and an engineer for the ISRU, so you could, at a minimum, go for 1 scientist, 1 engineer, and one miner.
 
-[[https://github.com/SteveBenz/pksmedia/blob/master/images/simlecrew.png|alt=Crew allocation]]
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/simplecrew.png|alt=Crew allocation]]
 
 The crew tab is breaking down for us what types of crew are needed for what parts.  In this base, it's pretty easy to figure it out.  You could just look at the requirements in the part details and get this far.  But as you get up into more complicated bases, having the full list of crew requirements in one spot is helpful.
 
@@ -159,7 +159,7 @@ After that, you can go for as many hangers-on as you like, but that's the minimu
 
 So let's look at production with just the three kerbals and see where we are if we add the storage for fertilizer and snacks:
 
-[[https://github.com/SteveBenz/pksmedia/blob/master/images/simleproduction.png|alt=Production]]
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/simpleproduction.png|alt=Production]]
 
 On this little base, we can see that we're actually using up almost all of the food that we produce in the farm with our three kerbals.  We're producing a steady stream of 6 shinies per day, and we'll have a full load after a year or so.  So why are we producing so much fertilizer?  Well, if you look at the fertilizer factory in the parts detail, you see that has a "capacity" of 6 (meaning it makes 6 fertilizer per day) and a farm has a capacity of 2 (meaning it makes 2 food per day out of 2 fertilizer per day).  So a fertilizer factory can actually support 3 farms, but we're only giving it one.  Hence it produces an excess of 4 fertilizer per day.  Okay, but since we've shown we don't really need more farms than we have, it's not that interesting.
 
