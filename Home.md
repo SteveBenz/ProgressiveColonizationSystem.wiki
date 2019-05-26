@@ -181,10 +181,15 @@ If you're in a hurry, you're going to want to add on a couple extra farms and ma
 
 ## Keeping it Supplied
 
-But for now, our tenuous foothold on the Mun is going to require a few supply drops to keep it going.  We're going to need to bring it supplies and take away the shinies every 300 days or so.
+But for now, our tenuous foothold on the Mun is going to require a few supply drops to keep it going.  We're going to need to bring it supplies and take away the shinies every 300 days or so.  So, here you are, building a space cargo vessel with some actual real cargo.  The flexible tank types available through StockAlike Station Parts Expansion Redux and B9 Part Switch really do a great job here.  Basically, you can build a space truck like what's shown here, go to the transfer tab, and press the button.  Bam.  Snacks out, Shinies in, Refueled and ready to go.
 
-  Intervessel Transfer
-  (Be sure to talk about Solar & heat)
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/transfer.png|alt=Intervessel Transfer]]
+
+Here I parked my lander pretty close.  The requirement to do transfers is 2.2km (physics-range).  While seasoned players will have little trouble getting far closer than that, we make it easy.
+
+## Progression
+
+show orbital mission around Mun with a scanner attached
   
 # To Duna
   Mission Planning 301 - multipart journeys
