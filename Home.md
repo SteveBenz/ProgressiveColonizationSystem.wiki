@@ -223,12 +223,30 @@ The cupcake calculator can't figure out what part belongs to what ship, so if yo
 
 
 # Tier2 and Beyond
-  T2 requires 3* generalists
-  You did do the scanning, right?
-  Scansats
-  (placement is incredibly nerfed)
-  Waypoint Manager mod (to let you know when you're in 150 yds)
-  Critical rover parts - mobile digger, crushin storage, crew cab with snacks
+
+Tier-0 and Tier-1 are the training wheels.  In these tiers, you can easily use 2-star generalists (Scientists & Engineers) -- a really trivial rank to achieve since all they have to do is land on Minmus.  At Tier-2, the stakes go up a bit as now you need Kerbals that have been outside of Kerbal's SOI.  The other new wrinkle is that the Scrounger now takes a new input, Crush-Ins, which have to be harvested away from the base.
+
+For starters, you'll need to build a base, just like you did at Tier-1, with the caveat that it needs to have storage for Tier-2 "Crush-Ins".  Likewise, you need to put a Scanner in orbit, just like before.  That's all old-hat and nothing that new.
+
+The new thing is that you should also build a rover or a vessel that's capable of mining and hauling some of those crushins.  The crucial part is the Crush-Ins Scrounger:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/crushinscrounger.png|alt=Where to find the crush-in drill]]
+
+Bolt that on to a rover or other small craft capable of hopping around on the configured body and configure it like all the other PKS parts.  You'll also need some storage for Crush-Ins.  Exactly how much depends on how many drills are at the base you're trying to supply.
+
+Once you get this thing to the target world, you'll only have to fetch two loads of Crush-Ins yourself.  After you've shown that the craft is capable of the job, you'll no longer need to fetch crush-ins at that base _as_long_as_the_rover_is_parked_nearby_!  So you'll need one of these for each base, and, if you decide to take it for a spin somewhere, it's important to bring it back to the base before very long.
+
+Once you've got your base landed and your crush-ins collector ready, the next thing to do is find some loose crush-ins.  That's available as a menu item on the scanner.
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/scanforstuff.png|alt=Finding some Loose Crush-Ins]]
+
+When you click this - a waypoint will be created.  The more scanners you have in orbit (defined simply as unmanned craft in a polar orbit), the closer the waypoint will be to your base.  Get your rover/ship to within 150 meters of the waypoint and you'll be able to start the drill.  This part is like any other tiered part - you'll need a Kerbal to run the drill (miner or engineer) and you'll need to keep them fed during the entire mission.  As usual, they won't go Tourist for a week, but they won't drill if they don't have food.  Note that the resource lode doesn't have an infinite amount of Crush-Ins, so you might need to visit more than one lode to fill your tank.  Once you fill the tank, head back to base and initiate a "Transfer" through the Cupcake dialog.
+
+> Tip!  Waypoint Manager is a great mod to help you navigate to waypoints.
+
+Typically, it'll take your base about a week to chew through the crushins you just provided, after which you'll have to repeat the exercise. 
+
+> Mod Author's Note!  You'll find that scanner satellites are fantastically OP -- if you have two of them the waypoints will be within a few km of your base.  The reason is that controlling rovers is known to be more than a little bit dodgy in KSP and it's really kindof boring to drive them (except when they randomly spin out of control).   I've personally had very little recent success with Bon Voyage...  My rovers keep ending up upside down, wedged halfway in the planet, stuff like that.  So, until there's a good solution, I'm sticking with trivial rover missions.
 
 # Extraplanetary Launchpads
   More Kerbal-Intensive than other stuff
