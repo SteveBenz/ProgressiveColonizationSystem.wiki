@@ -181,18 +181,46 @@ If you're in a hurry, you're going to want to add on a couple extra farms and ma
 
 ## Keeping it Supplied
 
-But for now, our tenuous foothold on the Mun is going to require a few supply drops to keep it going.  We're going to need to bring it supplies and take away the shinies every 300 days or so.  So, here you are, building a space cargo vessel with some actual real cargo.  The flexible tank types available through StockAlike Station Parts Expansion Redux and B9 Part Switch really do a great job here.  Basically, you can build a space truck like what's shown here, go to the transfer tab, and press the button.  Bam.  Snacks out, Shinies in, Refueled and ready to go.
+But for now, our tenuous foothold on the Mun is going to require a few supply drops to keep it going.  We're going to need to bring it supplies and take away the shinies every 300 days or so.  So, here you are, building a space cargo vessel with some actual real cargo.  The flexible tank types available through StockAlike Station Parts Expansion Redux and B9 Part Switch really do a great job here, because you can shift the cargo type in-flight.  Today you're hauling snacks, then you're hauling rocket parts, whatever, all with the same ship.  Basically, you can build a space truck like what's shown here, go to the transfer tab, and press the button.  Bam.  Snacks out, Shinies in, Refueled and ready to go.
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/transfer.png|alt=Intervessel Transfer]]
 
 Here I parked my lander pretty close.  The requirement to do transfers is 2.2km (physics-range).  While seasoned players will have little trouble getting far closer than that, we make it easy.
 
+This mechanism only works amongst landed craft, for orbital stations, you have to dock.  (Get Navyfish's Docking Port Alignment Indicator, and MechJeb's Smart RCS mode is extremely helpful.)
+
+The automated decision maker is almost always going to do the right thing.  One thing to watch for is that it takes into account whether there are Kerbals on board.  So, for example, if you have a rover that's completely unmanned and initiate a transfer, it'll dump all the snacks out of the Rover (thinking it's being abandoned).  If you put a Kerbal in it, it'll stock it with supplies instead.  If you really have to get that fine-grained control over what gets moved, then have a look at Kerbal Attachment System - it'll allow you to link craft that are close to each other.
+
 ## Progression
 
-show orbital mission around Mun with a scanner attached
-  
+So yeah!  A hundred days and the Mun base got those production & shinies breakthroughs!
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/breakthru.png|alt=Breakthrough!]]
+
+But alas.  While we can equip such gear, we're getting a whole lot of hate for the idea in the editor:
+
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/guardrails.png|alt=Complaints about deploying partially-researched tiers]]
+
+
+On landed bases, everything starts with scanning -- you can't dig it up if you can't find it.  If you have scanning and production tiers discovered (but nothing else), you _could_ kit out a new base with a next-generation stuff-scrounger.  That would work because the Tier-0 fertilizer factory & so forth can use the Tier-1 stuff that the scrounger delivers...  But there's no advantage to it.  You might as well wait.  Consequently, it's most sensible to wait until you have scanning, production and farming up to the next tier before advancing to the next level of gear.  Once you're ready to upgrade the tech in your landed base, an easy way to go is to start with the design for the last tier, "Configure" one of the parts, set it to the next tier and tell it to do that for all parts.  Bam, instant Tier-1 base.  However, usually you're going to want to expand on it and maybe fix some of the things you didn't like about the last generation.  Expanding it is a good idea because not only are the demands to reach the next tier higher (requiring more kerbals), but the next tier is also substantially more effective - so even though you're doubling the capacity, you're not actually doubling the number of trips to it.
+
+For the orbital base, you can either abandon it or you can design it in modular sections - so you can just undock and de-orbit the old hydroponic/scanning part and glue on a new one.  Or you can just leave the old part stuck on there.  No harm in that - unless you forget to shut down the old part (using the tweakables menu).  If you don't shut it down, your crew might decide to operate it rather than the newer part.
+
+
 # To Duna
-  Mission Planning 301 - multipart journeys
+
+One of the reasons why PKS insists on a full round-trip from a body to unlock it is to make sure that the player has a really good grip on how long the journey is.  For a trip to Duna, assuming you use the minimum delta-V launch windows, you're looking at roughly 3 kerbal years for a there-and-back journey.  It's gonna take some time.
+
+To plan this thing, you should break the mission down:
+
+* The en-route phase -- where you'll need to house and feed all your kerbals for the ~300 day trip.
+* The landed phase -- where your station will be landed, with some of the crew on Duna and some in orbit
+* The orbital phase -- you'll need a pilot/geologist running the scanner
+* The return phase -- you'll probably want to take some or all of the crew home.
+* If you choose to have crew stay at Duna, you'll need to figure out how long they'll have to wait for the next ship to arrive.
+
+The cupcake calculator can't figure out what part belongs to what ship, so if you're figuring on a single-launch, you'll have to design each part of the ship separately and staff it up as you expect it to be for each phase.
+
 
 # Tier2 and Beyond
   T2 requires 3* generalists
