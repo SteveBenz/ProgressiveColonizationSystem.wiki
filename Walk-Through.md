@@ -1,8 +1,4 @@
-Welcome to the ProgressiveColonizationSystem wiki!
-
-Pardon the dust...
-
-# Introduction
+# What To Expect in PKS
 
 This mod is for you if you want to do more than just plant flags and gather science when you get to other planets.  It's a life support mod, but not one that's built around realism - it's built around gameplay.  The mod encourages you to make a variety of vessels — you'll need bases, orbital outposts rovers and unmanned probes to be successful.  You'll need to make several trips in order to finally reach a self-sustaining colony, starting with a few brave explorers and followed up by large teams of specialist kerbals ready to go to space and stay there.
 
@@ -11,8 +7,6 @@ This mod also features a production chain, but it departs from the many producti
 Although the tech-tree is still there, the tech tree just governs what parts are available.  If you want to advance your colonies towards self-sufficiency, there's only one thing to do: go live there.  It's through actual practical experience that your Kerbals will learn how to survive out there.
 
 So hey, let's dive in and walk through the whole process of setting up colonies!
-
-TODO:  Don't push the stuff that doesn't work - heat, solar
 
 # To the Mun!
 
@@ -248,11 +242,16 @@ Typically, it'll take your base about a week to chew through the crushins you ju
 
 > Mod Author's Note!  You'll find that scanner satellites are fantastically OP — if you have several of them the waypoints will be within a few km of your base.  The reason is that controlling rovers is known to be more than a little bit dodgy in KSP and it's really kindof boring to drive them (except when they randomly spin out of control).   I've personally had very little recent success with Bon Voyage...  My rovers keep ending up upside down, wedged halfway in the planet, stuff like that.  So, until there's a good solution, I'm sticking with trivial rover missions.
 
+# Fly Safe!
+
+Make sure that you have a cache of reserve Tier-4 Snacks someplace where the Kerbals can't reach it but a robotic ship can.  At some point, you're going to blow off one of those Kerbal Alarm Clock warnings or the game will glitch something or (hopefully not!) the mod will go sideways and cause your Kerbals to forget to farm.  One thing to be particularly concerned about is Solar.  If you leave the base at night, you might leave it with zero electrical charge.  If you come back to it at night as well, it'll generate none and the whole production could be considered down for the whole duration of the time you last visited and the time you return.  Lots of mods and stock game elements are at risk for this sort of thing, so it's a good habit to build even if you don't stick with PKS.
 
 # Onward to Self-Sufficient Colonizes!
 
-When you really get far away from Kerbin, a mod like Extraplanetary Launchpads adds a great deal of fun to the game — it can be a drag waiting years for stuff to arrive from the homeworld.  PKS does not disable the existing EPL production chain (through metals), but hopefully you'll find it more satisfying to use the PKS chain.  The PKS Rocket Parts chain works similarly to the chain for Shinies, but differs in that you have to mix in "Complex Parts", which simulate parts that are just too complicated to make off-world.  As you advance through the Off-World Construction tiers, you'll need fewer and fewer of these parts to make a Rocket Part.  The Rocket Parts to actual rocket business is the same.  No change there.
+When you really get far away from Kerbin, a mod like Extraplanetary Launchpads adds a great deal of fun to the game — it can be a drag waiting years for stuff to arrive from the homeworld.  PKS does not disable the existing EPL production chain (through metals), but hopefully you'll find it more satisfying to use the PKS chain.  The PKS Rocket Parts chain works similarly to the chain for Shinies, but differs in that you have to mix in "Complex Parts", which simulate parts that are just too complicated to make off-world.  As you advance through the Off-World Construction tiers, you'll need fewer and fewer of these parts to make a Rocket Part.  The Rocket Parts to actual rocket business is the same.
 
-Fly Safe!  Make sure that you have a cache of reserve Tier-4 Snacks someplace where the Kerbals can't reach it but a robotic ship can.  At some point, you're going to blow off one of those Kerbal Alarm Clock warnings or the game will glitch something or (hopefully not!) the mod will go sideways and cause your Kerbals to forget to farm.
+If you haven't played with EPL for a while, there have been a number of new changes that you might like.  One of these is the ability to build _onto_ your base.  That is, you can place a "KS-MP Disposable Pad" on your base, which acts as a launchpad.  When you build a vessel (or more likely a sub-module) on that pad, it gets bolted onto your base.  Fantastic!
+
+# Keep In Touch
 
 Be sure and report on your experience with this mod (good or bad) to [[https://forum.kerbalspaceprogram.com/index.php?/topic/181852-15x~17x-progressivecolonizationsystem-life-support-colonization-for-more-fun-in-late-game/|the forum thread]] and feel free to file issues here on GitHub.
