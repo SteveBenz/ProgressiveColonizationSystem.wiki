@@ -4,7 +4,7 @@ Pardon the dust...
 
 # Introduction
 
-This mod is for you if you want to do more than just plant flags and gather science when you get to other planets.  It's a life support mod, but not one that's built around realism - it's built around gameplay.  The mod encourages you to make a variety of vessels -- you'll need bases, orbital outposts rovers and unmanned probes to be successful.  You'll need to make several trips in order to finally reach a self-sustaining colony, starting with a few brave explorers and followed up by large teams of specialist kerbals ready to go to space and stay there.
+This mod is for you if you want to do more than just plant flags and gather science when you get to other planets.  It's a life support mod, but not one that's built around realism - it's built around gameplay.  The mod encourages you to make a variety of vessels — you'll need bases, orbital outposts rovers and unmanned probes to be successful.  You'll need to make several trips in order to finally reach a self-sustaining colony, starting with a few brave explorers and followed up by large teams of specialist kerbals ready to go to space and stay there.
 
 This mod also features a production chain, but it departs from the many production-based mods that depend on finding just the right spot to land and working out complex interplays between production and efficiency.  It uses simple math that doesn't vary depending on where you land so you can easily plan your missions without resort to spreadsheets.
 
@@ -16,7 +16,7 @@ TODO:  Don't push the stuff that doesn't work - heat, solar
 
 # To the Mun!
 
-Early gameplay isn't much affected by this mod.  All of the command modules now contain a little bit of snacks in them -- enough for a few days in space.  So your first tool for planning your missions is just looking at the resource loadout on your command pod:
+Early gameplay isn't much affected by this mod.  All of the command modules now contain a little bit of snacks in them — enough for a few days in space.  So your first tool for planning your missions is just looking at the resource loadout on your command pod:
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/mk1cmdpod.PNG|alt=Supplies on the mk1 pod]]
 
@@ -72,7 +72,7 @@ Note that Scanning Tech has a couple of other treasures we'll need later - the K
 
 First, take a look at where we found this part - it's buried in the "PKS" tab - anything to do with progressive production will be found here.  You can also find the parts scattered around in life support and utilities, but this is your go-to tab for all things to do with production on your colonies and stations.
 
-Second, there's the crew tab.  All of the PKS tabs have a notion of required staffing.  They don't require you place the kerbal in the part to work, they just require the right kind of crew to be present anywhere on the station.  In this case, it requires a staffing level of .5 -- so one kerbal can operate two of these things.  Since we're starting at the bottom, this part will have to be Tier 0, so it requires a 1-star scientist or any biologist to run.  So you can see that in the early game, generalists are useful to have around, but as you go up in tiers, either you have to be quite adept at shuttling your Kerbals around the planets or you have to get a whole lot of specialists.  But in any case, you can see that a 2-star scientist is plenty enough to get you through the early days.
+Second, there's the crew tab.  All of the PKS tabs have a notion of required staffing.  They don't require you place the kerbal in the part to work, they just require the right kind of crew to be present anywhere on the station.  In this case, it requires a staffing level of .5 — so one kerbal can operate two of these things.  Since we're starting at the bottom, this part will have to be Tier 0, so it requires a 1-star scientist or any biologist to run.  So you can see that in the early game, generalists are useful to have around, but as you go up in tiers, either you have to be quite adept at shuttling your Kerbals around the planets or you have to get a whole lot of specialists.  But in any case, you can see that a 2-star scientist is plenty enough to get you through the early days.
 
 Third, there's the production.  First, the "capacity" is how much stuff the unit can produce, "input" is what it requires to do that production and, in the case of food-related things, there's a notion of "quality".  For snacks, what it's telling you is that the food it's producing at Tier-0 can only satisfy 20% of a Kerbal's diet.  The practical upshot for us is that if we hurl one of these things into orbit, it'll produce 2 units per day.  However, each Kerbal will eat no more than .2 of the food produced by this thing (the rest will have to be Snacks-Tier4 supplied from the planet).  So, at Tier0, you can jam 10 Kerbals on this station, and they'll eat 0.8x10 or 8 Snacks-Tier4 a day, and they'll go through .2x10 or 2 fertilizer.
 
@@ -103,7 +103,7 @@ In addition to the landed base, you need an orbiting base doing "Scanning" resea
 
 You can pull this off in a couple ways - one is to have a trivial craft that just includes room for a pilot, a scanning module, and snack storage.  That'll work.
 
-Another way to go is to have a base that does double-duty as a hydroponic research lab.  If you do that route, one thing you can consider is not having the scanning part be integral to the ship -- just dock it on.  That's a decent plan, as it allows you to carry on the hydroponic research in a not-completely-useless way.  If you're using Kerbal Attachment System (and you should, this is one of those mods that makes the game vastly more fun), you can also just directly bolt the part on.  If you're using Extraplanetary Launchpads (and you should, for the same reason), you can build the thing in-place as you need it.
+Another way to go is to have a base that does double-duty as a hydroponic research lab.  If you do that route, one thing you can consider is not having the scanning part be integral to the ship — just dock it on.  That's a decent plan, as it allows you to carry on the hydroponic research in a not-completely-useless way.  If you're using Kerbal Attachment System (and you should, this is one of those mods that makes the game vastly more fun), you can also just directly bolt the part on.  If you're using Extraplanetary Launchpads (and you should, for the same reason), you can build the thing in-place as you need it.
 
 You should also set up one or more relay and scanning satellites.  In addition to  helping with stock game problems (e.g. avoiding those grumpy moments when you want to upload science from your lab and finding that you're not facing Kerbin), when you get to Tier-2, having those up there will make your life easier.  We'll talk about why later, but yeah, even at Tier-0, you should get them up there, if for no other reasons than to act like you know what you're doing.
 
@@ -132,7 +132,7 @@ Here's a basic base with just one drill, one shinies, and one farm.  When we ask
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/tier0munbasewarnings.png|alt=First cut at a base]]
 
-So yeah, we seem to have forgotten the storage.  That's easy enough -- we're going to blow off storing snacks and fertilizer.  The only reason you'd want to store those things is if either:
+So yeah, we seem to have forgotten the storage.  That's easy enough — we're going to blow off storing snacks and fertilizer.  The only reason you'd want to store those things is if either:
 
 1.  You want to use it elsewhere (e.g. on your orbital base)
 2.  You want a buffer in the event you run out of power or need to temporarily house some extra Kerbals or something.
@@ -141,7 +141,7 @@ But like I said, our Tier-0 base isn't something we're going to be committed to 
 
 > You'll also notice that there's a seemingly huge amount of ore storage.  That's owing to the goofiness of the stock ISRU conversion mechanism when you're not at the base.  If you have a base with an ISRU and a drill and no storage, you'll find that if you turn it on and watch it go, it'll produce fuel.  But...  If you go to the tracking station, let a few days go by, and come back to your ISRU, no fuel will have been produced!  The reason why has to do with the way it calculates these things.  Basically, it runs all your parts for a day, individually.  So, for example, it'll run your drill for a day - find that it produces a whole lot, but there's no place to store it, so your base has zero ore.  Then it runs the ISRU, finds it has no input and produces nothing.  So, to get ideal production out of an ISRU, what you have to do is have an ore tank big enough to store an entire kerbal-day worth of ore.  Ouch.  So yeah, having a big ore tank is a good idea.  The ore tank size basically governs how much fuel the ISRU produces when you're not passing time at the base.
 
-But the storage is one thing -- what it's *really* bent about is this: "Need to set up the target for the world-specific parts".  What that means is that it wants us to do is set the parts up for a particular body, you do that by clicking "Change Setup" in the part tweakables:
+But the storage is one thing — what it's *really* bent about is this: "Need to set up the target for the world-specific parts".  What that means is that it wants us to do is set the parts up for a particular body, you do that by clicking "Change Setup" in the part tweakables:
 
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/partsetup.png|alt=Part Setup]]
 
@@ -202,7 +202,7 @@ But alas.  While we can equip such gear, we're getting a whole lot of hate for t
 [[https://github.com/SteveBenz/pksmedia/blob/master/images/guardrails.png|alt=Complaints about deploying partially-researched tiers]]
 
 
-On landed bases, everything starts with scanning -- you can't dig it up if you can't find it.  If you have scanning and production tiers discovered (but nothing else), you _could_ kit out a new base with a next-generation stuff-scrounger.  That would work because the Tier-0 fertilizer factory & so forth can use the Tier-1 stuff that the scrounger delivers...  But there's no advantage to it.  You might as well wait.  Consequently, it's most sensible to wait until you have scanning, production and farming up to the next tier before advancing to the next level of gear.  Once you're ready to upgrade the tech in your landed base, an easy way to go is to start with the design for the last tier, "Configure" one of the parts, set it to the next tier and tell it to do that for all parts.  Bam, instant Tier-1 base.  However, usually you're going to want to expand on it and maybe fix some of the things you didn't like about the last generation.  Expanding it is a good idea because not only are the demands to reach the next tier higher (requiring more kerbals), but the next tier is also substantially more effective - so even though you're doubling the capacity, you're not actually doubling the number of trips to it.
+On landed bases, everything starts with scanning — you can't dig it up if you can't find it.  If you have scanning and production tiers discovered (but nothing else), you _could_ kit out a new base with a next-generation stuff-scrounger.  That would work because the Tier-0 fertilizer factory & so forth can use the Tier-1 stuff that the scrounger delivers...  But there's no advantage to it.  You might as well wait.  Consequently, it's most sensible to wait until you have scanning, production and farming up to the next tier before advancing to the next level of gear.  Once you're ready to upgrade the tech in your landed base, an easy way to go is to start with the design for the last tier, "Configure" one of the parts, set it to the next tier and tell it to do that for all parts.  Bam, instant Tier-1 base.  However, usually you're going to want to expand on it and maybe fix some of the things you didn't like about the last generation.  Expanding it is a good idea because not only are the demands to reach the next tier higher (requiring more kerbals), but the next tier is also substantially more effective - so even though you're doubling the capacity, you're not actually doubling the number of trips to it.
 
 For the orbital base, you can either abandon it or you can design it in modular sections - so you can just undock and de-orbit the old hydroponic/scanning part and glue on a new one.  Or you can just leave the old part stuck on there.  No harm in that - unless you forget to shut down the old part (using the tweakables menu).  If you don't shut it down, your crew might decide to operate it rather than the newer part.
 
@@ -213,10 +213,10 @@ One of the reasons why PKS insists on a full round-trip from a body to unlock it
 
 To plan this thing, you should break the mission down:
 
-* The en-route phase -- where you'll need to house and feed all your kerbals for the ~300 day trip.
-* The landed phase -- where your station will be landed, with some of the crew on Duna and some in orbit
-* The orbital phase -- you'll need a pilot/geologist running the scanner
-* The return phase -- you'll probably want to take some or all of the crew home.
+* The en-route phase — where you'll need to house and feed all your kerbals for the ~300 day trip.
+* The landed phase — where your station will be landed, with some of the crew on Duna and some in orbit
+* The orbital phase — you'll need a pilot/geologist running the scanner
+* The return phase — you'll probably want to take some or all of the crew home.
 * If you choose to have crew stay at Duna, you'll need to figure out how long they'll have to wait for the next ship to arrive.
 
 The cupcake calculator can't figure out what part belongs to what ship, so if you're figuring on a single-launch, you'll have to design each part of the ship separately and staff it up as you expect it to be for each phase.
@@ -224,7 +224,7 @@ The cupcake calculator can't figure out what part belongs to what ship, so if yo
 
 # Tier2 and Beyond
 
-Tier-0 and Tier-1 are the training wheels.  In these tiers, you can easily use 2-star generalists (Scientists & Engineers) -- a really trivial rank to achieve since all they have to do is land on Minmus.  At Tier-2, the stakes go up a bit as now you need Kerbals that have been outside of Kerbal's SOI.  The other new wrinkle is that the Scrounger now takes a new input, Crush-Ins, which have to be harvested away from the base.
+Tier-0 and Tier-1 are the training wheels.  In these tiers, you can easily use 2-star generalists (Scientists & Engineers) — a really trivial rank to achieve since all they have to do is land on Minmus.  At Tier-2, the stakes go up a bit as now you need Kerbals that have been outside of Kerbal's SOI.  The other new wrinkle is that the Scrounger now takes a new input, Crush-Ins, which have to be harvested away from the base.
 
 For starters, you'll need to build a base, just like you did at Tier-1, with the caveat that it needs to have storage for Tier-2 "Crush-Ins".  Likewise, you need to put a Scanner in orbit, just like before.  That's all old-hat and nothing that new.
 
@@ -246,10 +246,13 @@ When you click this - a waypoint will be created.  The more scanners you have in
 
 Typically, it'll take your base about a week to chew through the crushins you just provided, after which you'll have to repeat the exercise. 
 
-> Mod Author's Note!  You'll find that scanner satellites are fantastically OP -- if you have two of them the waypoints will be within a few km of your base.  The reason is that controlling rovers is known to be more than a little bit dodgy in KSP and it's really kindof boring to drive them (except when they randomly spin out of control).   I've personally had very little recent success with Bon Voyage...  My rovers keep ending up upside down, wedged halfway in the planet, stuff like that.  So, until there's a good solution, I'm sticking with trivial rover missions.
+> Mod Author's Note!  You'll find that scanner satellites are fantastically OP — if you have several of them the waypoints will be within a few km of your base.  The reason is that controlling rovers is known to be more than a little bit dodgy in KSP and it's really kindof boring to drive them (except when they randomly spin out of control).   I've personally had very little recent success with Bon Voyage...  My rovers keep ending up upside down, wedged halfway in the planet, stuff like that.  So, until there's a good solution, I'm sticking with trivial rover missions.
 
-# Extraplanetary Launchpads
-  More Kerbal-Intensive than other stuff
-  Requires parts from Kerban
-  Recyclers make some rocket parts and some ComplexParts
 
+# Onward to Self-Sufficient Colonizes!
+
+When you really get far away from Kerbin, a mod like Extraplanetary Launchpads adds a great deal of fun to the game — it can be a drag waiting years for stuff to arrive from the homeworld.  PKS does not disable the existing EPL production chain (through metals), but hopefully you'll find it more satisfying to use the PKS chain.  The PKS Rocket Parts chain works similarly to the chain for Shinies, but differs in that you have to mix in "Complex Parts", which simulate parts that are just too complicated to make off-world.  As you advance through the Off-World Construction tiers, you'll need fewer and fewer of these parts to make a Rocket Part.  The Rocket Parts to actual rocket business is the same.  No change there.
+
+Fly Safe!  Make sure that you have a cache of reserve Tier-4 Snacks someplace where the Kerbals can't reach it but a robotic ship can.  At some point, you're going to blow off one of those Kerbal Alarm Clock warnings or the game will glitch something or (hopefully not!) the mod will go sideways and cause your Kerbals to forget to farm.
+
+Be sure and report on your experience with this mod (good or bad) to [[https://forum.kerbalspaceprogram.com/index.php?/topic/181852-15x~17x-progressivecolonizationsystem-life-support-colonization-for-more-fun-in-late-game/|the forum thread]] and feel free to file issues here on GitHub.
