@@ -189,7 +189,7 @@ The automated decision maker is almost always going to do the right thing.  One 
 
 So yeah!  A hundred days and the Mun base got those production & shinies breakthroughs!
 
-[[https://github.com/SteveBenz/pksmedia/blob/master/images/breakthru.png|alt=Breakthrough!]]
+[[https://github.com/SteveBenz/pksmedia/blob/master/images/breakthruboring.png|alt=Breakthrough!]]
 
 But alas.  While we can equip such gear, we're getting a whole lot of hate for the idea in the editor:
 
@@ -254,4 +254,4 @@ If you haven't played with EPL for a while, there have been a number of new chan
 
 # Keep In Touch
 
-Be sure and report on your experience with this mod (good or bad) to [[https://forum.kerbalspaceprogram.com/index.php?/topic/181852-15x~17x-progressivecolonizationsystem-life-support-colonization-for-more-fun-in-late-game/|the forum thread]] and feel free to file issues here on GitHub.
+Be sure and report on your experience with this mod (good or bad) to [[the forum thread|https://forum.kerbalspaceprogram.com/index.php?/topic/181852-15x~17x-progressivecolonizationsystem-life-support-colonization-for-more-fun-in-late-game/]] and feel free to file issues here on GitHub.
