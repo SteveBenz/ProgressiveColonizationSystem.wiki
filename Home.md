@@ -246,6 +246,29 @@ Typically, it'll take your base about a week to chew through the crushins you ju
 
 Make sure that you have a cache of reserve Tier-4 Snacks someplace where the Kerbals can't reach it but a robotic ship can.  At some point, you're going to blow off one of those Kerbal Alarm Clock warnings or the game will glitch something or (hopefully not!) the mod will go sideways and cause your Kerbals to forget to farm.  One thing to be particularly concerned about is Solar.  If you leave the base at night, you might leave it with zero electrical charge.  If you come back to it at night as well, it'll generate none and the whole production could be considered down for the whole duration of the time you last visited and the time you return.  Lots of mods and stock game elements are at risk for this sort of thing, so it's a good habit to build even if you don't stick with PKS.
 
+# Upgrade with Extraplanetary Launchpads
+
+This mod is built to dovetail with EPL, and one of the things you can do with EPL upgrade your parts.  That's right, if you have EPL installed and you've got a perfectly good Tier-2 base, you can bump the parts up to Tier-3 once you get the tech unlocked without sending down a whole new base!  That sounds pretty good, eh?  Well, here's how you do it:
+
+1. Before you get going you should double check that you've got kerbals that are actually qualified to run the next tier of gear!  Review the crew requirements mentioned above, but for example, for Tier-3 producers, you need 4* generalists or 1* specialists.
+2. Next, you need yourself a qualified engineer or mechanic to do the upgrade - this will need to be a mechanic or engineer.  For example, if you're upgrading to Tier-3, you'll need a 1* mechanic or 4* engineer.  How much time it takes depends on the part, but it's usually 10 days.  Usually you'll be doing this on a base that already produces rocket parts.   Your best bet is to shut down the rocket-part factory and use the mechanics to do the upgrades.  You can upgrade parts in parallel, but remember that each part requires a dedicated kerbal.
+3. You need some RocketParts on the station - the amount varies per part, but it's usually 500.
+4. You need some buffer.  While the part is being upgraded it's not working at all.  This can take down all or part of your production chain.
+5. You need to be careful of always upgrading parts in the right order; that's the tricky part.
+
+The order is dictated by this fact:  a converter can use higher-tier inputs, but not lower tier ones.  That is, if we upgrade our farms first, that's bad news.  A Tier-3 farm can't do anything with the Tier-2 fertilizer that your fertilizer factory is producing.  If you upgrade the farm first,  it's dead useless until the fertilizer and drill are upgraded.  It's the same story we talked about before.  You need to wait for the whole chain to be unlocked before you start in.
+
+The first thing to do is upgrade the scanner in orbit, then the drills on the surface - you need to upgrade both the drill on the stations *and* the drill on your crush-ins rover!  Once you do that, you'll need to do the crushins-gathering rigmarole again at the higher tier.  So yeah, go to the scanner hub in orbit, locate the right tier of crushins, drive the rover out to it, suck some up, bring it back to the base (and yeah, you'll have to convert your storage over to the new tier of crushins), and dump it on the base.  Assuming all goes well, your rover will resume auto-mining the crushins for you.
+
+Now that the drill is upgraded, you can tackle the rest of the parts.  Note that usually it's only strictly necessary to upgrade one of your farms.
+
+The upgrade option only opens up at Tier-2 for most parts.  (The scanner is the sole exception; it can be upgraded at Tier-0).  The reasons are mainly these:
+
+1. The idea of Tier-0 and Tier-1 parts is that they're highly experimental.  This rule is meant to mimic the idea that the parts need wholesale redesign to really make a go of it.
+2. It's easy for new players to get sideways with the tiered production; there are guardrails in the VAB that keep folks on the right path.
+
+If you're really committed to upgrading your Tier-0 base, you can always use EPL to do just that.
+
 # Onward to Self-Sufficient Colonizes!
 
 When you really get far away from Kerbin, a mod like Extraplanetary Launchpads adds a great deal of fun to the game — it can be a drag waiting years for stuff to arrive from the homeworld.  PKS does not disable the existing EPL production chain (through metals), but hopefully you'll find it more satisfying to use the PKS chain.  The PKS Rocket Parts chain works similarly to the chain for Shinies, but differs in that you have to mix in "Complex Parts", which simulate parts that are just too complicated to make off-world.  As you advance through the Off-World Construction tiers, you'll need fewer and fewer of these parts to make a Rocket Part.  The Rocket Parts to actual rocket business is the same.
