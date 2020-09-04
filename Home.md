@@ -101,6 +101,8 @@ Another way to go is to have a base that does double-duty as a hydroponic resear
 
 You should also set up one or more relay and scanning satellites.  In addition to  helping with stock game problems (e.g. avoiding those grumpy moments when you want to upload science from your lab and finding that you're not facing Kerbin), when you get to Tier-2, having those up there will make your life easier.  We'll talk about why later, but yeah, even at Tier-0, you should get them up there, if for no other reasons than to act like you know what you're doing.
 
+There are two flavors of scanners - a small part that only works for Tier-0 and Tier-1 and only requires one kerbal to run.  The larger part requires two crew and can be used at Tier-2 on.  These parts need to be run from an orbital base in the same planetary system as the target.  For example, you can create a base orbiting the Mun that has scanner parts for both the Mun and Minmus.  Each of those scanners requires its own dedicated crew to run, so, for example, if you have the larger scanners for Mun and Minmus, you'd need 4 pilots/geologists to run the scanner and probably a scientist/biologist to run the hydroponic farm.
+
 ## Planning for your base
 
 The really key parts to a landed facility are a Scrounger (okay, okay, it's a drill), a fertilizer factory and a farm.  With just those, you can make some food.  It's also worthwhile to make some "Shinies", which are just things you can sell back on Kerban for cash and reputation.  One thing that doesn't work is hydroponics - that's for orbit and doesn't work when landed.
