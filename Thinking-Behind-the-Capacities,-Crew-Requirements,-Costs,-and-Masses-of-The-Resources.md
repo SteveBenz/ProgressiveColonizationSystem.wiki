@@ -78,3 +78,49 @@ create shinies at all, you could make 1200 in a mission, so we could call T0 100
 shiny at Tier-0 and ramp it up by doubling it at each tier.  If you take the time to haul a mess
 of T5 shinies, you deserve to get paid, I suppose.
 
+# Hydroponics and mass-efficiency
+
+_The numbers quoted in this section are for a release that will come after 3.0.  Prior to that,_
+_the masses of the hydroponics parts and the mass of fertilizer were different._
+
+PKS tweaks the masses of the SSPX "Greenhouse" and "Aquaculture" parts that have been repurposed
+as PKS "Hydroponic" parts.  The goal is to provide a game-balanced part that sorta looks like it
+could do the work it's claiming to do.  SSPX provides us with 2 beautiful greenhouse parts, one at
+2.5m and one at 3.75m and a "Aquaculture" part with the same size characteristics of the 3.75m "Greenhouse"
+but being substantially more massive.
+
+To put some numbers on this, a kerbal uses one snack per day, and each snack is 2kg, so if you
+just throw a mess of snacks in a container, the mass you'll need is 2kg/kerbal/day.  If you're
+using Tier-3 hydroponics, then the math gets more complicated.  Let's use Tier-3 as our example,
+and tier-3 has an "efficiency" of .75 - so each kerbal uses .25 units of snacks and .75 units
+of hydroponics, which translates to .75 units of fertilizer. A unit of fertilizer is .1kg, so
+usage per day is .25*2+.75*.1 or .575kg/day.  The whole hydroponic part weighs 4250kg, and
+but it can support 4/.75=5.333 kerbals, so for one kerbal, you have to push 796.875kg worth
+of hydroponic part to get that 1.425kg/day savings.  What that means in practical terms is that
+to make lugging the hydroponic part worth it, your voyage would have to last 796.875/1.425=559.2105
+days.  (Though, practically speaking, it's worse than that, as the hydroponic part still costs
+you big on the capture burn, but an empty snack container does not).
+
+A ~600 day break-even point seems too high.  Even if you take it up to Tier-4,
+the numbers still don't favor Hydroponics for a Duna mission (let alone an Eve mission).
+
+Given that PKS bakes all life support requirements into "Snacks", we have to say that the ton
+of hydroponic stuff required per kerbal isn't unreasonable if you say that it's the complete
+life-support system for a kerbal.  I'm not aware of what the ISS numbers are, but I'd bet it's
+not far out-of-line with that.
+
+Perhaps snacks should weigh 3kg rather than 2 - meaning the tier-4 equation becomes
+(4250/(4/.9))/(3-(.1*3+.9*.1)) or 366 days, which would make it almost good for Duna.
+But the rub of it is this - to get to a 300-day break-even point, you have to have a
+mass-savings of part-mass/300days in this case roughly 3.5kg, which would pretty much
+dictate a 4kg/day snack pile.  That seems excessive.  Or we could cut the effective
+part-mass in half, which seems out of line as well.
+
+The core of the problem here might just be that life-support has been over-simplified
+in this model and that it will never, really make sense to use the hydroponics parts
+for interplanetary travel (at least for the inner planets).  But on the other hand,
+those inner planets are already pretty cheap to get to, in terms of delta-v, so people
+who are min-maxers can carry on trucking huge amounts of snacks around and those who
+just like the aesthetic of hydroponics can carry on using them.
+
+
