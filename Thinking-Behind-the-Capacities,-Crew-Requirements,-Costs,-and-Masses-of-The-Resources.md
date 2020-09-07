@@ -94,7 +94,7 @@ just throw a mess of snacks in a container, the mass you'll need is 2kg/kerbal/d
 using Tier-3 hydroponics, then the math gets more complicated.  Let's use Tier-3 as our example,
 and tier-3 has an "efficiency" of .75 - so each kerbal uses .25 units of snacks and .75 units
 of hydroponics, which translates to .75 units of fertilizer. A unit of fertilizer is .1kg, so
-usage per day is .25*2+.75*.1 or .575kg/day.  The whole hydroponic part weighs 4250kg, and
+usage per day is `.25*2+.75*.1` or .575kg/day.  The whole hydroponic part weighs 4250kg, and
 but it can support 4/.75=5.333 kerbals, so for one kerbal, you have to push 796.875kg worth
 of hydroponic part to get that 1.425kg/day savings.  What that means in practical terms is that
 to make lugging the hydroponic part worth it, your voyage would have to last 796.875/1.425=559.2105
@@ -110,16 +110,16 @@ life-support system for a kerbal.  I'm not aware of what the ISS numbers are, bu
 not far out-of-line with that.
 
 Perhaps snacks should weigh 3kg rather than 2 - meaning the tier-4 equation becomes
-(4250/(4/.9))/(3-(.1*3+.9*.1)) or 366 days, which would make it almost good for Duna.
+`(4250/(4/.9))/(3-(.1*3+.9*.1))` or 366 days, which would make it almost good for Duna.
 But the rub of it is this - to get to a 300-day break-even point, you have to have a
 mass-savings of part-mass/300days in this case roughly 3.5kg, which would pretty much
 dictate a 4kg/day snack pile.  That seems excessive.  Or we could cut the effective
 part-mass in half, which seems out of line as well.
 
 The core of the problem here might just be that life-support has been over-simplified
-in this model and that it will never, really make sense to use the hydroponics parts
-for interplanetary travel (at least for the inner planets).  But on the other hand,
-those inner planets are already pretty cheap to get to, in terms of delta-v, so people
+in this mod and that it will never, really make sense to use the hydroponics parts
+for travel to the inner planets.  But on the other hand,
+those inner planets are already pretty cheap to get to, so people
 who are min-maxers can carry on trucking huge amounts of snacks around and those who
 just like the aesthetic of hydroponics can carry on using them.
 
